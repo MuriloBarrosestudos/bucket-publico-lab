@@ -1,0 +1,16 @@
+Exercício – Criar um bucket S3. Envie um arquivo texto e o acesse via URL pública.
+Professor Ramalho
+
+27 de jan. (editado: 27 de jan.)
+100 pontos
+Data de entrega: Amanhã, 23:59
+Crie e acesse um bucket no Amazon S3. Envie um arquivo texto e acesse via URL pública.
+
+Passo a passo para criar um bucket S3 via Console AWS:
+
+1. Acesse o S3
+2. Clique em 'Create bucket'
+3. Defina nome e região
+4. Aceite configurações padrão e crie
+
+A entrega será o envio do link do Bucket criado para o e-mail.
